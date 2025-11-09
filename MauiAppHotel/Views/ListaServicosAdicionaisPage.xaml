@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.ListaServicosAdicionaisPage"
+             Title="Serviços Adicionais">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="15">
+
+            <Label Text="Selecione os serviços adicionais:"
+                   FontAttributes="Bold"
+                   FontSize="18"
+                   HorizontalOptions="Center" />
+
+            <HorizontalStackLayout Spacing="10">
+                <CheckBox x:Name="chkCafe" />
+                <Label Text="Café da Manhã" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10">
+                <CheckBox x:Name="chkEstacionamento" />
+                <Label Text="Estacionamento" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10">
+                <CheckBox x:Name="chkPiscina" />
+                <Label Text="Acesso à Piscina" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10">
+                <CheckBox x:Name="chkSpa" />
+                <Label Text="Spa e massagem" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <Button Text="Confirmar"
+                    Clicked="BtnConfirmar_Clicked"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="White"
+                    CornerRadius="10" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
